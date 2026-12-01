@@ -38,6 +38,10 @@
   td.si { color: var(--color-acento); font-weight: 700; }
   td.no { color: var(--color-texto-suave); }
   tfoot td, tfoot th { font-weight: 700; border-bottom: 0; }
+  tr.precio td { font-family: var(--fuente-titulo); font-size: 1.35rem; font-weight: 800; color: var(--color-acento-2); }
+  tr.precio td small { display: block; font-family: var(--fuente-texto); font-size: .78rem; font-weight: 600; color: var(--color-texto-suave); }
+  .nota-precios { margin-top: .9rem; font-size: .92rem; color: var(--color-texto-suave); }
+  .condiciones, .servicios-extra { margin-top: 1.5rem; }
   .servicios-extra > li { border-left: 4px solid var(--color-acento-2); }
   .fases { counter-reset: f; list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; }
   .fases li { counter-increment: f; flex: 1 1 260px; display: flex; flex-direction: column; gap: .4rem; padding: 1.4rem; border-radius: .9rem; background: var(--color-superficie); border: var(--borde-ancho) solid var(--color-borde-suave); }
@@ -146,21 +150,46 @@
             <tr><th scope="row">Asistencias, constancias y panel de cuotas</th><td class="no">—</td><td class="no">—</td><td class="si">Sí</td></tr>
           </tbody>
           <tfoot>
-            <tr><th scope="row">Implementación</th><td><span class="pendiente">Por definir</span></td><td><span class="pendiente">Por definir</span></td><td><span class="pendiente">Por definir</span></td></tr>
-            <tr><th scope="row">Mensualidad</th><td><span class="pendiente">Por definir</span></td><td><span class="pendiente">Por definir</span></td><td><span class="pendiente">Por definir</span></td></tr>
+            <tr class="precio"><th scope="row">Implementación</th><td>$7,000</td><td>$13,000</td><td>$19,000</td></tr>
+            <tr class="precio"><th scope="row">Mensualidad</th><td>$550</td><td>$800</td><td>$1,200<small>+ conversaciones de WhatsApp al costo</small></td></tr>
           </tfoot>
         </table>
       </div>
+      <p class="nota-precios">Precios en pesos mexicanos, más IVA.</p>
+      <ul class="bloques condiciones">
+        <li><h3>Qué cubre la mensualidad</h3><p>Servidor, respaldos, actualizaciones de seguridad, soporte y cambios menores de contenido.</p></li>
+        <li><h3>Plazo mínimo de 12 meses</h3><p>Si el servicio se cancela antes, se cubre la diferencia contra el costo completo de implementación.</p></li>
+        <li><h3>Pago anual adelantado</h3><p>Al pagar 12 mensualidades por adelantado, una es sin costo.</p></li>
+        <li><h3>Cambios mayores</h3><p>Secciones nuevas o rediseño se cotizan por separado.</p></li>
+      </ul>
     </div>
   </section>
 
   <section aria-labelledby="extra-t">
     <div class="contenedor">
-      <div class="seccion-cabeza"><p class="antetitulo">Servicios complementarios</p><h2 id="extra-t">Presencia continua</h2><p>Se combinan con cualquier plan y se alimentan del mismo contenido del sitio.</p></div>
+      <div class="seccion-cabeza"><p class="antetitulo">Servicio complementario</p><h2 id="extra-t">Manejo de redes sociales</h2><p>Facebook e Instagram, con videos generados con IA: presentación de asociadas, invitaciones a eventos y contenido de afiliación. Se combina con cualquier plan del sitio.</p></div>
+      <div class="tabla-envoltura" role="region" aria-labelledby="extra-t" tabindex="0">
+        <table>
+          <thead><tr><th scope="col">Incluye al mes</th><th scope="col">Esencial</th><th scope="col">Activo</th><th scope="col">Comunidad</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Publicaciones (imagen o carrusel)</th><td>8</td><td>12</td><td>16</td></tr>
+            <tr><th scope="row">Videos cortos (10 a 20 segundos)</th><td>4</td><td>8</td><td>12</td></tr>
+            <tr><th scope="row">Videos largos (aprox. 1 minuto)</th><td class="no">—</td><td>1</td><td>2</td></tr>
+            <tr><th scope="row">Respuesta a comentarios públicos</th><td>Lunes a viernes, una revisión al día</td><td>Lunes a viernes, dos revisiones al día</td><td>Lunes a sábado, dos revisiones al día</td></tr>
+            <tr><th scope="row">Mensajes privados</th><td>Se canalizan al Consejo</td><td>Lunes a viernes en horario laboral, con respuestas aprobadas</td><td>Lunes a sábado, respuesta en máximo 4 horas hábiles</td></tr>
+            <tr><th scope="row">Reporte mensual</th><td>Básico</td><td>Con métricas</td><td>Con métricas y recomendaciones</td></tr>
+          </tbody>
+          <tfoot>
+            <tr class="precio"><th scope="row">Mensualidad</th><td>$3,500</td><td>$5,800</td><td>$8,900</td></tr>
+          </tfoot>
+        </table>
+      </div>
+      <p class="nota-precios">Precios en pesos mexicanos, más IVA. Contratando sitio web y redes Activo o Comunidad: 10% de descuento en redes.</p>
       <ul class="bloques servicios-extra">
-        <li><h3>Manejo de redes sociales</h3><p>Publicaciones de eventos, noticias y empresas de asociadas en Facebook e Instagram, con calendario mensual.</p><span class="pendiente">Costo por definir</span></li>
-        <li><h3>Videos generados con IA</h3><p>Cápsulas para redes y para el sitio: presentación de asociadas, invitaciones a eventos y contenido de afiliación.</p><span class="pendiente">Costo por definir</span></li>
-        <li><h3>App para asociadas</h3><p>Fase opcional: el área de asociadas como app en el celular, con avisos de eventos y cuotas.</p><span class="pendiente">Se cotiza por separado</span></li>
+        <li><h3>Extras</h3><p>Video corto adicional: $400 · Video largo adicional: $1,200 · Cobertura de un evento con fotos y publicación el mismo día: $1,500.</p></li>
+        <li><h3>No incluye</h3><p>Presupuesto de publicidad pagada en Meta. Incluye una ronda de cambios por pieza.</p></li>
+        <li><h3>Para publicar a tiempo</h3><p>El Consejo comparte la información de eventos y noticias con al menos 3 días de anticipación.</p></li>
+        <li><h3>App para asociadas</h3><p>Fase opcional: el área de asociadas como app en el celular, con avisos de eventos y cuotas. Se cotiza por separado.</p></li>
       </ul>
     </div>
   </section>
@@ -205,7 +234,7 @@
       <ol>
         <li>Revisar las maquetas y elegir tema y plan.</li>
         <li>Confirmar datos del capítulo: cuotas, contacto oficial, padrón y calendario.</li>
-        <li>Definir inversión y calendario de entrega.</li>
+        <li>Elegir paquete de redes sociales y acordar calendario de entrega.</li>
       </ol>
       <p class="firma">José Luis Sauri · Isaac Sauri<span>Contacto: <span class="pendiente">Teléfono y correo por agregar</span></span></p>
     </div>

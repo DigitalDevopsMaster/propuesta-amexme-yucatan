@@ -38,7 +38,8 @@ eventos, años) no se capturan: se calculan del padrón y del calendario.
 
 | Pendiente | Responsable |
 |---|---|
-| Implementación y mensualidad de cada plan | José Luis Sauri · Isaac Sauri |
-| Costo de redes sociales y videos con IA | José Luis Sauri · Isaac Sauri |
 | Teléfono y correo de contacto en la firma | José Luis Sauri · Isaac Sauri |
 | Calendario de entrega por fase | José Luis Sauri · Isaac Sauri |
+
+Precios definidos (más IVA): sitio 7,000 + 550 / 13,000 + 800 / 19,000 + 1,200;
+redes 3,500 / 5,800 / 8,900 al mes.
