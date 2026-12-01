@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es" data-modo="claro" data-plan="3">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AMEXME Yucatán · Tema Editorial (maqueta)</title>
+<meta name="description" content="Directorio de empresas de mujeres en Yucatán y afiliación a AMEXME Capítulo Yucatán.">
+<script>(function(){var r=document.documentElement;try{var q=new URLSearchParams(location.search);var m=q.get("m")||localStorage.getItem("ax.modo"),t=localStorage.getItem("ax.texto"),p=q.get("plan")||localStorage.getItem("ax.plan");if(!m&&matchMedia("(prefers-contrast: more)").matches)m="contraste";r.dataset.modo=m||"claro";if(t)r.dataset.texto=t;r.dataset.plan=p||"3";}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../compartido/marca.css"><link rel="stylesheet" href="../compartido/semantico.css"><link rel="stylesheet" href="../compartido/base.css"><link rel="stylesheet" href="../editorial/tema.css">
+
+</head>
+<body data-raiz="../" data-tema="editorial">
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<div class="banda-maqueta">
+  <span>Maqueta · <strong>Tema 2 de 3: Editorial</strong></span>
+  <div class="grupo-control" role="group" aria-label="Ver la maqueta como plan">
+    <button type="button" data-accion="plan" data-valor="1">Plan 1</button>
+    <button type="button" data-accion="plan" data-valor="2">Plan 2</button>
+    <button type="button" data-accion="plan" data-valor="3">Plan 3</button>
+  </div>
+  <a href="../index.html">Ver temas y planes</a>
+  <button type="button" class="banda-maqueta__pend" data-accion="pendientes"><span data-conteo-pendientes>0</span> pendientes</button>
+  <p class="plan-descripcion" data-plan-descripcion aria-live="polite"></p>
+</div>
+<div class="barra-util">
+  <div class="contenedor barra-util__fila">
+    <a class="acceso-socias" href="../socias.html" data-plan-min="2"><svg class="icono" aria-hidden="true"><use href="#i-candado"/></svg>Acceso asociadas</a>
+    <div class="controles">
+      <div class="grupo-control" role="group" aria-label="Idioma">
+        <button type="button" data-accion="idioma" data-valor="es" lang="es">ES</button>
+        <button type="button" data-accion="idioma" data-valor="en" lang="en">EN</button>
+      </div>
+      <div class="grupo-control" role="group" aria-label="Modo de visualización">
+        <button type="button" data-accion="modo" data-valor="claro" title="Modo claro"><svg class="icono" aria-hidden="true"><use href="#i-sol"/></svg><span class="sr-only">Modo claro</span></button>
+        <button type="button" data-accion="modo" data-valor="oscuro" title="Modo oscuro"><svg class="icono" aria-hidden="true"><use href="#i-luna"/></svg><span class="sr-only">Modo oscuro</span></button>
+        <button type="button" data-accion="modo" data-valor="contraste" title="Alto contraste"><svg class="icono" aria-hidden="true"><use href="#i-contraste"/></svg><span class="sr-only">Alto contraste</span></button>
+      </div>
+      <div class="grupo-control" role="group" aria-label="Tamaño del texto">
+        <button type="button" data-accion="texto" data-valor="normal" title="Texto normal">A</button>
+        <button type="button" data-accion="texto" data-valor="grande" title="Texto grande">A+</button>
+        <button type="button" data-accion="texto" data-valor="muy-grande" title="Texto muy grande">A++</button>
+      </div>
+    </div>
+  </div>
+</div>
+<header class="cabecera">
+  <div class="contenedor cabecera__fila">
+    <a class="cabecera__logo" href="index.html"><img src="../assets/marca/logo-blanco.webp" alt="AMEXME Capítulo Yucatán, inicio" width="300" height="83"></a>
+    <nav class="nav" aria-label="Principal">
+      <ul>
+        <li><a href="directorio.html" aria-current="page">Directorio</a></li>
+        <li><a href="index.html#afiliate">Afíliate</a></li>
+        <li data-plan-min="3"><a href="../eventos.html">Eventos</a></li>
+        <li><a href="index.html#noticias">Noticias</a></li>
+        <li><a href="index.html#nosotras">Nosotras</a></li>
+        <li><a href="index.html#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <a class="boton boton--cta" href="index.html#afiliate">Afíliate</a>
+  </div>
+</header>
+<main id="contenido">
+<section class="directorio-pagina" id="directorio">
+  <div class="contenedor">
+    <div id="vista-lista">
+      <div class="seccion-cabeza"><p class="antetitulo">Directorio de asociadas</p><h1>Empresas de mujeres en Yucatán</h1><p>Busca por servicio, producto, giro o nombre. Contacta directo a cada empresaria.</p></div>
+      <div class="buscador"><label><svg class="icono" aria-hidden="true"><use href="#i-buscar"/></svg><span class="sr-only">Buscar en el directorio</span><input id="buscar-socia" type="search" placeholder="Ej. contabilidad, pasteles, fajas, oficinas" autocomplete="off"></label></div>
+      <ul class="chips" id="filtro-giros" aria-label="Filtrar por giro"></ul>
+      <p class="conteo" id="conteo" role="status" aria-live="polite"></p>
+      <ul class="resultados" id="resultados"></ul>
+    </div>
+    <div id="vista-ficha" hidden></div>
+  </div>
+</section></main>
+<footer class="pie" id="contacto">
+  <div class="contenedor">
+    <div class="pie__fila">
+      <div class="pie__col"><img class="pie__logo" src="../assets/marca/logo-blanco.webp" alt="AMEXME Capítulo Yucatán" width="300" height="83" loading="lazy"><p>Asociación Mexicana de Mujeres Empresarias, A.C. Parte de la red mundial FCEM.</p></div>
+      <div class="pie__col"><h2>Contacto</h2><p data-dato="contacto.direccion"></p><p><a data-dato-enlace="contacto.telefono" href="#"><span data-dato="contacto.telefono"></span></a></p><p data-dato="contacto.horario"></p><p>WhatsApp: <span data-dato="contacto.whatsapp"></span></p></div>
+      <div class="pie__col"><h2>Red AMEXME</h2><a href="https://www.amexme.org/">AMEXME Nacional</a><a href="https://fcem.org/?lang=es">FCEM · Red mundial</a><a data-dato-enlace="redes.facebook" href="#">Facebook</a><a data-dato-enlace="redes.instagram" href="#">Instagram</a></div>
+    </div>
+    <p class="pie__legal"><a href="#">Aviso de privacidad</a> · <a href="#">Términos</a> · © <span data-anio></span> AMEXME Capítulo Yucatán</p>
+  </div>
+</footer>
+<script src="../compartido/datos.js"></script><script src="../compartido/socias.js"></script><script src="../compartido/sitio.js"></script><script src="../compartido/verificar-contraste.js"></script>
+</body>
+</html>

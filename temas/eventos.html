@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="es" data-modo="claro" data-plan="3">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>AMEXME Yucatán · Calendario de eventos (maqueta)</title>
+<meta name="description" content="Calendario de eventos">
+<script>(function(){var r=document.documentElement;try{var q=new URLSearchParams(location.search);var m=q.get("m")||localStorage.getItem("ax.modo"),t=localStorage.getItem("ax.texto"),p=q.get("plan")||localStorage.getItem("ax.plan");if(!m&&matchMedia("(prefers-contrast: more)").matches)m="contraste";r.dataset.modo=m||"claro";if(t)r.dataset.texto=t;r.dataset.plan=p||"3";}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="compartido/marca.css"><link rel="stylesheet" href="compartido/semantico.css"><link rel="stylesheet" href="compartido/base.css"><link rel="stylesheet" href="compartido/planes.css">
+<script>(function(){var t=new URLSearchParams(location.search).get("tema");try{t=t||localStorage.getItem("ax.tema")}catch(e){}t=["institucional","editorial","comunidad"].indexOf(t)>=0?t:"institucional";document.write('<link rel="stylesheet" href="'+t+'/tema.css">');document.documentElement.dataset.tema=t;})();</script>
+</head>
+<body data-raiz="" data-ficha="institucional/directorio.html">
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<div class="banda-maqueta">
+  <span>Maqueta · <strong>Calendario de eventos</strong></span>
+  <div class="grupo-control" role="group" aria-label="Ver la maqueta como plan">
+    <button type="button" data-accion="plan" data-valor="1">Plan 1</button>
+    <button type="button" data-accion="plan" data-valor="2">Plan 2</button>
+    <button type="button" data-accion="plan" data-valor="3">Plan 3</button>
+  </div>
+  <a href="index.html">Ver temas y planes</a>
+  <button type="button" class="banda-maqueta__pend" data-accion="pendientes"><span data-conteo-pendientes>0</span> pendientes</button>
+  <p class="plan-descripcion" data-plan-descripcion aria-live="polite"></p>
+</div>
+<div class="barra-util">
+  <div class="contenedor barra-util__fila">
+    <a class="acceso-socias" href="socias.html" data-plan-min="2"><svg class="icono" aria-hidden="true"><use href="#i-candado"/></svg>Acceso asociadas</a>
+    <div class="controles">
+      <div class="grupo-control" role="group" aria-label="Idioma">
+        <button type="button" data-accion="idioma" data-valor="es" lang="es">ES</button>
+        <button type="button" data-accion="idioma" data-valor="en" lang="en">EN</button>
+      </div>
+      <div class="grupo-control" role="group" aria-label="Modo de visualización">
+        <button type="button" data-accion="modo" data-valor="claro" title="Modo claro"><svg class="icono" aria-hidden="true"><use href="#i-sol"/></svg><span class="sr-only">Modo claro</span></button>
+        <button type="button" data-accion="modo" data-valor="oscuro" title="Modo oscuro"><svg class="icono" aria-hidden="true"><use href="#i-luna"/></svg><span class="sr-only">Modo oscuro</span></button>
+        <button type="button" data-accion="modo" data-valor="contraste" title="Alto contraste"><svg class="icono" aria-hidden="true"><use href="#i-contraste"/></svg><span class="sr-only">Alto contraste</span></button>
+      </div>
+      <div class="grupo-control" role="group" aria-label="Tamaño del texto">
+        <button type="button" data-accion="texto" data-valor="normal" title="Texto normal">A</button>
+        <button type="button" data-accion="texto" data-valor="grande" title="Texto grande">A+</button>
+        <button type="button" data-accion="texto" data-valor="muy-grande" title="Texto muy grande">A++</button>
+      </div>
+    </div>
+  </div>
+</div>
+<header class="cabecera">
+  <div class="contenedor cabecera__fila">
+    <a class="cabecera__logo" href="institucional/index.html"><img src="institucional/../assets/marca/logo-blanco.webp" alt="AMEXME Capítulo Yucatán, inicio" width="300" height="83"></a>
+    <nav class="nav" aria-label="Principal">
+      <ul>
+        <li><a href="institucional/directorio.html">Directorio</a></li>
+        <li><a href="institucional/index.html#afiliate">Afíliate</a></li>
+        <li data-plan-min="3"><a href="institucional/../eventos.html">Eventos</a></li>
+        <li><a href="institucional/index.html#noticias">Noticias</a></li>
+        <li><a href="institucional/index.html#nosotras">Nosotras</a></li>
+        <li><a href="institucional/index.html#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+    <a class="boton boton--cta" href="institucional/index.html#afiliate">Afíliate</a>
+  </div>
+</header>
+<main id="contenido">
+<section class="area" aria-labelledby="ev-t">
+  <div class="contenedor">
+    <div class="area__aviso" data-solo-plan12><span class="etiqueta-plan">Plan 3</span> El calendario con registro y pago es parte del Plan 3. Cámbialo en la banda superior para verlo.</div>
+    <div data-plan-min="3">
+      <div class="seccion-cabeza"><p class="antetitulo">Agenda del capítulo</p><h1 id="ev-t">Calendario de eventos</h1><p>Las cifras de eventos del sitio se calculan de este calendario: hoy hay <b data-cifra="eventos"></b> eventos cargados.</p></div>
+      <div class="eventos-fila">
+        <ul class="eventos-lista" data-eventos="10"></ul>
+        <aside class="registro" aria-labelledby="reg-t">
+          <h2 id="reg-t">Registro</h2>
+          <ol class="pasos-registro"><li>Elige el evento</li><li>Regístrate como socia o invitada</li><li>Paga en línea si tiene costo</li><li>Recibe tu acceso y recordatorio por WhatsApp</li></ol>
+          <p class="nota">Después del evento: lista de asistencia, constancias y galería.</p>
+        </aside>
+      </div>
+    </div>
+  </div>
+</section></main>
+<footer class="pie" id="contacto">
+  <div class="contenedor">
+    <div class="pie__fila">
+      <div class="pie__col"><img class="pie__logo" src="institucional/../assets/marca/logo-blanco.webp" alt="AMEXME Capítulo Yucatán" width="300" height="83" loading="lazy"><p>Asociación Mexicana de Mujeres Empresarias, A.C. Parte de la red mundial FCEM.</p></div>
+      <div class="pie__col"><h2>Contacto</h2><p data-dato="contacto.direccion"></p><p><a data-dato-enlace="contacto.telefono" href="#"><span data-dato="contacto.telefono"></span></a></p><p data-dato="contacto.horario"></p><p>WhatsApp: <span data-dato="contacto.whatsapp"></span></p></div>
+      <div class="pie__col"><h2>Red AMEXME</h2><a href="https://www.amexme.org/">AMEXME Nacional</a><a href="https://fcem.org/?lang=es">FCEM · Red mundial</a><a data-dato-enlace="redes.facebook" href="#">Facebook</a><a data-dato-enlace="redes.instagram" href="#">Instagram</a></div>
+    </div>
+    <p class="pie__legal"><a href="#">Aviso de privacidad</a> · <a href="#">Términos</a> · © <span data-anio></span> AMEXME Capítulo Yucatán</p>
+  </div>
+</footer>
+<script src="compartido/datos.js"></script><script src="compartido/socias.js"></script><script src="compartido/sitio.js"></script><script src="compartido/verificar-contraste.js"></script>
+<script>(function(){var t=document.documentElement.dataset.tema;document.querySelectorAll('a[href^="institucional/"]').forEach(function(a){a.setAttribute("href",a.getAttribute("href").replace("institucional/",t+"/"));});})();</script>
+</body>
+</html>

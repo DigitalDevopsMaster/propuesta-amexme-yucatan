@@ -1,0 +1,60 @@
+/* ============================================================
+   TEMA 3 · COMUNIDAD — directorio primero, estilo app
+   Búsqueda centrada, tarjetas redondeadas, acento naranja.
+   CSS clásico con flexbox. Solo variables --color-*.
+   ============================================================ */
+:root { --radio: 1.25rem; }
+
+/* Cabecera ------------------------------------------------------ */
+.cabecera { background: var(--color-fondo); border-bottom: var(--borde-ancho) solid var(--color-borde-suave); position: sticky; top: 0; z-index: 50; }
+.cabecera__fila { display: flex; align-items: center; gap: 1.25rem; min-height: 4.5rem; flex-wrap: wrap; padding-top: .5rem; padding-bottom: .5rem; }
+.cabecera__logo { display: flex; padding: .45rem .9rem; border-radius: .8rem; background: var(--color-banda-1); }
+.cabecera__logo img { width: 170px; }
+.nav { flex: 1; }
+.nav ul { display: flex; justify-content: center; flex-wrap: wrap; gap: .25rem; list-style: none; }
+.nav a { display: inline-flex; padding: .5rem .9rem; border-radius: 999px; color: var(--color-texto); text-decoration: none; font-weight: 700; font-size: .95rem; }
+.nav a:hover, .nav a[aria-current="page"] { background: var(--color-superficie-alta); }
+@media (max-width: 980px) { .nav { order: 3; flex-basis: 100%; } .nav ul { justify-content: flex-start; } .cabecera { position: static; } }
+
+/* Portada ------------------------------------------------------- */
+.portada { position: relative; overflow: hidden; padding: 4.5rem 0 3.5rem; background: var(--color-fondo-alterno); text-align: center; }
+.portada::before, .portada::after { content: ""; position: absolute; border-radius: 50%; }
+.portada::before { width: 420px; height: 420px; left: -140px; top: -160px; background: color-mix(in srgb, var(--marca-naranja) 22%, transparent); }
+.portada::after { width: 360px; height: 360px; right: -120px; bottom: -180px; background: color-mix(in srgb, var(--marca-magenta) 16%, transparent); }
+.portada__texto { position: relative; z-index: 1; display: flex; flex-direction: column; align-items: center; gap: 1.25rem; }
+.portada h1 { font-size: clamp(2.1rem, 5.5vw, 3.8rem); font-weight: 800; max-width: 18ch; }
+.portada__bajada { font-size: 1.15rem; color: var(--color-texto-suave); }
+.portada .buscador { width: 100%; max-width: 720px; }
+.portada .buscador label { border-radius: 999px; box-shadow: 0 10px 30px var(--color-sombra); }
+.portada .buscador .boton { border-radius: 999px; }
+.portada .giros { justify-content: center; max-width: 900px; }
+
+/* Cómo funciona ------------------------------------------------- */
+.como { padding: 2.5rem 0; }
+.pasos { counter-reset: p; display: flex; flex-wrap: wrap; gap: 1rem; list-style: none; }
+.pasos li { flex: 1 1 240px; display: flex; flex-direction: column; gap: .3rem; padding: 1.4rem; border-radius: var(--radio); background: var(--color-superficie); border: var(--borde-ancho) solid var(--color-borde-suave); }
+.pasos .icono { width: 2.2rem; height: 2.2rem; padding: .4rem; border-radius: 50%; background: var(--color-cta-fondo); color: var(--color-cta-texto); }
+.pasos b { font-family: var(--fuente-titulo); font-size: 1.2rem; }
+.pasos span { color: var(--color-texto-suave); }
+
+/* Tarjetas tipo app --------------------------------------------- */
+.resultados > li { flex: 1 1 240px; }
+.tarjeta-socia { border-radius: var(--radio); box-shadow: 0 8px 24px var(--color-sombra); border-color: transparent; }
+.tarjeta-socia__logo { border-radius: 50%; }
+.giro { border-radius: var(--radio); }
+
+/* Panel de socia ------------------------------------------------ */
+.panel-socia { background: var(--color-banda-1); color: var(--color-banda-texto); }
+.panel-socia h2, .panel-socia .antetitulo { color: var(--color-banda-texto); }
+.panel-socia { --color-acento-2: var(--color-banda-texto); --color-pendiente: var(--color-banda-texto); }
+.panel-socia__texto { flex: 1 1 420px; display: flex; flex-direction: column; gap: .8rem; align-items: flex-start; }
+.panel-socia__tarjeta { flex: 1 1 360px; display: flex; flex-direction: column; gap: 1rem; align-items: flex-start; padding: 1.75rem; border-radius: var(--radio); border: 2px solid var(--color-banda-texto); }
+
+.proximos .evento { border-radius: var(--radio); }
+.proximos .evento__fecha { background: var(--color-cta-fondo); color: var(--color-cta-texto); }
+.afiliate { background: var(--color-fondo-alterno); }
+.afiliate__caja { border-radius: var(--radio); box-shadow: 0 10px 30px var(--color-sombra); }
+.afiliate__beneficios .icono { width: 2.4rem; height: 2.4rem; padding: .45rem; border-radius: 50%; background: var(--color-superficie-alta); color: var(--color-acento); }
+.video, .noticias__lista article { border-radius: var(--radio); }
+.consejera img { border-radius: 50%; aspect-ratio: 1; }
+.consejera { align-items: center; text-align: center; }

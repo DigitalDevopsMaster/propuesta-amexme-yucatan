@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="es" data-modo="claro" data-plan="3">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Temas y planes · AMEXME Yucatán</title>
+<script>(function(){var r=document.documentElement;try{var m=localStorage.getItem("ax.modo"),t=localStorage.getItem("ax.texto"),p=localStorage.getItem("ax.plan");r.dataset.modo=m||"claro";if(t)r.dataset.texto=t;r.dataset.plan=p||"3";}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="compartido/marca.css">
+<link rel="stylesheet" href="compartido/semantico.css">
+<link rel="stylesheet" href="compartido/base.css">
+<style>
+  .selector-cabeza { background: var(--color-banda-1); color: var(--color-banda-texto); padding: 3rem 0; }
+  .selector-cabeza .contenedor { display: flex; flex-direction: column; gap: 1rem; align-items: flex-start; }
+  .selector-cabeza img { width: 240px; }
+  .selector-cabeza h1 { color: var(--color-banda-texto); font-size: clamp(1.9rem, 4.5vw, 3rem); font-weight: 800; }
+  .selector-cabeza p { max-width: 68ch; font-size: 1.1rem; }
+  .dos-decisiones { display: flex; flex-wrap: wrap; gap: 1rem; list-style: none; margin-top: .5rem; }
+  .dos-decisiones li { flex: 1 1 260px; padding: 1rem 1.2rem; border-radius: .8rem; border: 2px solid var(--color-banda-texto); }
+  .dos-decisiones b { display: block; font-family: var(--fuente-titulo); font-size: 1.1rem; }
+  .tarjetas { display: flex; flex-wrap: wrap; gap: 1.25rem; list-style: none; }
+  .tarjetas > li { flex: 1 1 320px; display: flex; flex-direction: column; border-radius: 1rem; overflow: hidden; background: var(--color-superficie); border: var(--borde-ancho) solid var(--color-borde-suave); }
+  .tarjetas img { width: 100%; aspect-ratio: 900 / 601; object-fit: cover; object-position: top; border-bottom: var(--borde-ancho) solid var(--color-borde-suave); }
+  .tarjetas__texto { display: flex; flex-direction: column; gap: .6rem; padding: 1.4rem; flex: 1; }
+  .tarjetas__texto h3 { font-size: 1.5rem; }
+  .tarjetas__texto p { color: var(--color-texto-suave); }
+  .tarjetas__texto .boton { margin-top: auto; align-self: flex-start; }
+  .planes { display: flex; flex-wrap: wrap; gap: 1.25rem; list-style: none; }
+  .planes > li { flex: 1 1 300px; display: flex; flex-direction: column; gap: .8rem; padding: 1.6rem; border-radius: 1rem; background: var(--color-superficie); border: var(--borde-ancho) solid var(--color-borde-suave); }
+  .planes > li:nth-child(2) { border: 2px solid var(--color-acento); }
+  .planes > li:nth-child(3) { border: 2px solid var(--color-acento-2); }
+  .planes h3 { font-size: 1.35rem; }
+  .planes ul { list-style: none; display: flex; flex-direction: column; gap: .4rem; font-size: .95rem; }
+  .planes ul li::before { content: "✓ "; color: var(--color-acento); font-weight: 700; }
+  .planes .nota { font-size: .85rem; color: var(--color-texto-suave); margin-top: auto; }
+  .paginas-plan { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
+</style>
+</head>
+<body data-raiz="">
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<div class="barra-util">
+  <div class="contenedor barra-util__fila">
+    <a class="acceso-socias" href="../index.html">← Volver a la propuesta</a>
+    <div class="controles">
+      <div class="grupo-control" role="group" aria-label="Modo de visualización">
+        <button type="button" data-accion="modo" data-valor="claro" title="Modo claro"><svg class="icono" aria-hidden="true"><use href="#i-sol"/></svg><span class="sr-only">Modo claro</span></button>
+        <button type="button" data-accion="modo" data-valor="oscuro" title="Modo oscuro"><svg class="icono" aria-hidden="true"><use href="#i-luna"/></svg><span class="sr-only">Modo oscuro</span></button>
+        <button type="button" data-accion="modo" data-valor="contraste" title="Alto contraste"><svg class="icono" aria-hidden="true"><use href="#i-contraste"/></svg><span class="sr-only">Alto contraste</span></button>
+      </div>
+    </div>
+  </div>
+</div>
+<header class="selector-cabeza">
+  <div class="contenedor">
+    <img src="assets/marca/logo-blanco.webp" alt="AMEXME Capítulo Yucatán" width="900" height="248">
+    <h1>Maquetas del nuevo sitio</h1>
+    <p>Para elegir el sitio hay dos decisiones independientes. Cualquier tema funciona con cualquier plan.</p>
+    <ul class="dos-decisiones">
+      <li><b>1. Cómo se ve</b>Tres temas visuales con el mismo contenido.</li>
+      <li><b>2. Qué hace</b>Tres planes funcionales. Dentro de cada maqueta, la banda superior permite cambiar de plan y ver qué aparece o desaparece.</li>
+    </ul>
+  </div>
+</header>
+
+<main id="contenido">
+  <section aria-labelledby="temas-t">
+    <div class="contenedor">
+      <div class="seccion-cabeza"><p class="antetitulo">Decisión 1</p><h2 id="temas-t">Tres temas visuales</h2></div>
+      <ul class="tarjetas">
+        <li><img src="assets/vistas/institucional.webp" alt="Vista previa del tema Institucional: buscador al frente y foto del Consejo" width="900" height="601">
+          <div class="tarjetas__texto"><h3>Institucional</h3><p>Confianza de cámara empresarial. Azul dominante, buscador del directorio en la portada y cifras del capítulo.</p><a class="boton boton--cta" href="institucional/index.html">Ver tema Institucional</a></div></li>
+        <li><img src="assets/vistas/editorial.webp" alt="Vista previa del tema Editorial: foto a pantalla completa con el lema de AMEXME" width="900" height="601">
+          <div class="tarjetas__texto"><h3>Editorial</h3><p>Revista de historias. Magenta dominante, el lema a pantalla completa y los testimonios en video al frente.</p><a class="boton boton--cta" href="editorial/index.html">Ver tema Editorial</a></div></li>
+        <li><img src="assets/vistas/comunidad.webp" alt="Vista previa del tema Comunidad: búsqueda centrada y giros como botones" width="900" height="601">
+          <div class="tarjetas__texto"><h3>Comunidad</h3><p>Directorio primero, estilo app. Búsqueda centrada, giros de un toque y tarjetas redondeadas.</p><a class="boton boton--cta" href="comunidad/index.html">Ver tema Comunidad</a></div></li>
+      </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="planes-t" style="background: var(--color-fondo-alterno)">
+    <div class="contenedor">
+      <div class="seccion-cabeza"><p class="antetitulo">Decisión 2</p><h2 id="planes-t">Tres planes funcionales</h2><p>Cada plan incluye todo lo del anterior.</p></div>
+      <ul class="planes">
+        <li><h3>Plan 1 · Presencia</h3><p>Lo que hoy tiene el sitio, resuelto para que funcione.</p>
+          <ul><li>Directorio con búsqueda por giro y servicio</li><li>Página propia por asociada, indexable en Google</li><li>Afiliación con costos, requisitos y solicitud segura</li><li>Noticias y sala de prensa</li><li>Consejo, historia y videos</li><li>SEO, Google Analytics y accesibilidad</li><li>Panel para editar contenido</li></ul>
+          <p class="nota">Las asociadas actualizan su ficha mediante el Consejo.</p></li>
+        <li><h3>Plan 2 · Comunidad</h3><p>Plan 1 + área privada de asociadas.</p>
+          <ul><li>Cada socia edita su ficha desde el celular</li><li>Estado de membresía y renovación</li><li>Reporte de visitas y contactos recibidos</li><li>Ofertas entre socias</li><li>Documentos del capítulo</li><li>Padrón y solicitudes con flujo de revisión</li></ul>
+          <p class="nota">El reporte de contactos es el argumento de renovación de cada socia.</p></li>
+        <li><h3>Plan 3 · Gestión</h3><p>Plan 2 + operación completa del capítulo.</p>
+          <ul><li>Calendario de eventos con registro</li><li>Pago en línea de eventos y cuotas</li><li>Recordatorios por WhatsApp verificado</li><li>Listas de asistencia y constancias</li><li>Panel del Consejo: cuotas al corriente y vencidas</li><li>Estadísticas para informes del Consejo</li></ul>
+          <p class="nota">Reduce el trabajo administrativo del Consejo.</p></li>
+      </ul>
+      <div class="paginas-plan">
+        <a class="boton boton--secundario" href="socias.html">Ver área de asociadas (Plan 2 y 3)</a>
+        <a class="boton boton--secundario" href="eventos.html">Ver calendario de eventos (Plan 3)</a>
+      </div>
+    </div>
+  </section>
+</main>
+<script src="compartido/datos.js"></script>
+<script src="compartido/socias.js"></script>
+<script src="compartido/sitio.js"></script>
+</body>
+</html>

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="es" data-modo="claro" data-plan="3">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Propuesta digital · AMEXME Capítulo Yucatán</title>
+<meta name="description" content="Propuesta de sitio web, directorio de asociadas, área privada y gestión de eventos para AMEXME Capítulo Yucatán.">
+<script>(function(){var r=document.documentElement;try{var m=localStorage.getItem("ax.modo"),t=localStorage.getItem("ax.texto");r.dataset.modo=m||"claro";if(t)r.dataset.texto=t;}catch(e){}})();</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700;800&family=Open+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="temas/compartido/marca.css">
+<link rel="stylesheet" href="temas/compartido/semantico.css">
+<link rel="stylesheet" href="temas/compartido/base.css">
+<style>
+  .portada-p { background: var(--color-banda-1); color: var(--color-banda-texto); padding: 4rem 0 3.5rem; }
+  .portada-p .contenedor { display: flex; flex-direction: column; gap: 1.25rem; align-items: flex-start; }
+  .portada-p img { width: 260px; }
+  .portada-p h1 { color: var(--color-banda-texto); font-size: clamp(2.1rem, 5.2vw, 3.8rem); font-weight: 800; max-width: 20ch; }
+  .portada-p p { font-size: 1.2rem; max-width: 62ch; }
+  .portada-p .meta { display: flex; flex-wrap: wrap; gap: .5rem 2rem; font-size: .95rem; }
+  .portada-p .botones { display: flex; flex-wrap: wrap; gap: .75rem; }
+  .bloques { display: flex; flex-wrap: wrap; gap: 1rem; list-style: none; }
+  .bloques > li { flex: 1 1 300px; display: flex; flex-direction: column; gap: .5rem; padding: 1.4rem; border-radius: .9rem; background: var(--color-superficie); border: var(--borde-ancho) solid var(--color-borde-suave); }
+  .bloques h3 { font-size: 1.1rem; }
+  .bloques p { color: var(--color-texto-suave); font-size: .97rem; }
+  .bloques .pendiente { align-self: flex-start; }
+  .bloques .num { font-family: var(--fuente-titulo); font-weight: 800; color: var(--color-acento-2); font-size: .85rem; letter-spacing: .1em; }
+  .alterno { background: var(--color-fondo-alterno); }
+  .publicos > li { border-top: 4px solid var(--color-acento); }
+  .publicos .icono { width: 2rem; height: 2rem; color: var(--color-acento); }
+  .tabla-envoltura { overflow-x: auto; border-radius: 1rem; border: var(--borde-ancho) solid var(--color-borde-suave); background: var(--color-superficie); }
+  table { width: 100%; min-width: 640px; border-collapse: collapse; }
+  th, td { padding: .8rem 1rem; text-align: left; border-bottom: 1px solid var(--color-borde-suave); vertical-align: top; }
+  thead th { font-family: var(--fuente-titulo); background: var(--color-banda-1); color: var(--color-banda-texto); }
+  tbody th { font-weight: 600; }
+  td.si { color: var(--color-acento); font-weight: 700; }
+  td.no { color: var(--color-texto-suave); }
+  tfoot td, tfoot th { font-weight: 700; border-bottom: 0; }
+  .servicios-extra > li { border-left: 4px solid var(--color-acento-2); }
+  .fases { counter-reset: f; list-style: none; display: flex; flex-wrap: wrap; gap: 1rem; }
+  .fases li { counter-increment: f; flex: 1 1 260px; display: flex; flex-direction: column; gap: .4rem; padding: 1.4rem; border-radius: .9rem; background: var(--color-superficie); border: var(--borde-ancho) solid var(--color-borde-suave); }
+  .fases li::before { content: "Fase " counter(f); font-family: var(--fuente-titulo); font-weight: 800; color: var(--color-acento-2); }
+  .fases p { color: var(--color-texto-suave); font-size: .95rem; }
+  .cierre { background: var(--color-banda-2); color: var(--color-banda-texto); --color-pendiente: var(--color-banda-texto); }
+  .cierre h2 { color: var(--color-banda-texto); }
+  .cierre .contenedor { display: flex; flex-direction: column; gap: 1.25rem; }
+  .cierre ol { display: flex; flex-direction: column; gap: .6rem; padding-left: 1.3rem; max-width: 70ch; }
+  .firma { margin-top: 1rem; font-family: var(--fuente-titulo); font-size: 1.2rem; font-weight: 700; }
+  .firma span { display: block; font-family: var(--fuente-texto); font-weight: 400; font-size: .95rem; }
+</style>
+</head>
+<body data-raiz="temas/">
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<div class="barra-util">
+  <div class="contenedor barra-util__fila">
+    <div class="controles">
+      <div class="grupo-control" role="group" aria-label="Modo de visualización">
+        <button type="button" data-accion="modo" data-valor="claro" title="Modo claro"><svg class="icono" aria-hidden="true"><use href="#i-sol"/></svg><span class="sr-only">Modo claro</span></button>
+        <button type="button" data-accion="modo" data-valor="oscuro" title="Modo oscuro"><svg class="icono" aria-hidden="true"><use href="#i-luna"/></svg><span class="sr-only">Modo oscuro</span></button>
+        <button type="button" data-accion="modo" data-valor="contraste" title="Alto contraste"><svg class="icono" aria-hidden="true"><use href="#i-contraste"/></svg><span class="sr-only">Alto contraste</span></button>
+      </div>
+      <div class="grupo-control" role="group" aria-label="Tamaño del texto">
+        <button type="button" data-accion="texto" data-valor="normal" title="Texto normal">A</button>
+        <button type="button" data-accion="texto" data-valor="grande" title="Texto grande">A+</button>
+        <button type="button" data-accion="texto" data-valor="muy-grande" title="Texto muy grande">A++</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<header class="portada-p">
+  <div class="contenedor">
+    <img src="temas/assets/marca/logo-blanco.webp" alt="AMEXME Capítulo Yucatán" width="900" height="248">
+    <h1>Un sitio que genera negocio para las asociadas y le ahorra trabajo al Consejo</h1>
+    <p>Propuesta de sitio web, directorio de empresas, área privada de asociadas y gestión de eventos para AMEXME Capítulo Yucatán.</p>
+    <div class="botones"><a class="boton boton--cta" href="temas/index.html">Ver las maquetas</a><a class="boton boton--banda" href="#planes">Comparar planes</a></div>
+    <div class="meta"><span>Preparada por: <b>José Luis Sauri · Isaac Sauri</b></span><span>Fecha: <b>diciembre de 2026</b></span><span>Vigencia: <b>30 días</b></span></div>
+  </div>
+</header>
+
+<main id="contenido">
+  <section aria-labelledby="favor-t">
+    <div class="contenedor">
+      <div class="seccion-cabeza"><p class="antetitulo">Punto de partida</p><h2 id="favor-t">Lo que el capítulo ya tiene a favor</h2></div>
+      <ul class="bloques">
+        <li><h3>Un directorio con 66 asociadas</h3><p>Logos, puestos y datos de contacto ya reunidos: la base de una herramienta de negocios.</p></li>
+        <li><h3>Historias en video</h3><p>15 testimonios de asociadas en YouTube, listos para darles más visibilidad.</p></li>
+        <li><h3>Un Consejo con imagen propia</h3><p>Fotografía profesional del Consejo 2025-2028 y semblanzas de cada integrante.</p></li>
+        <li><h3>El respaldo de una red mundial</h3><p>Más de 60 años de AMEXME en México y la red FCEM en 120 países.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="alterno" aria-labelledby="oport-t">
+    <div class="contenedor">
+      <div class="seccion-cabeza"><p class="antetitulo">Diagnóstico · diciembre 2026</p><h2 id="oport-t">Oportunidades que encontramos</h2><p>Revisión del sitio actual, su código, su presencia en buscadores y la experiencia de cada tipo de visitante.</p></div>
+      <ul class="bloques">
+        <li><span class="num">01</span><h3>Buscar por servicio</h3><p>El directorio busca solo por nombre de la asociada. Quien necesita "contadora" o "banquetes" no encuentra a las empresas que lo ofrecen.</p></li>
+        <li><span class="num">02</span><h3>Copiar un teléfono</h3><p>Una protección contra copia impide seleccionar texto en todo el sitio, incluidos los datos de contacto de las asociadas.</p></li>
+        <li><span class="num">03</span><h3>Directorio en PDF</h3><p>La sección aparece como "temporalmente fuera de servicio" desde junio de 2026.</p></li>
+        <li><span class="num">04</span><h3>Actualizar la ficha desde el celular</h3><p>El formulario del directorio indica que solo funciona en computadora.</p></li>
+        <li><span class="num">05</span><h3>Costos y tiempos de afiliación</h3><p>La página de afiliación explica requisitos, pero no el costo ni el tiempo de respuesta.</p></li>
+        <li><span class="num">06</span><h3>Documentos sensibles</h3><p>La solicitud pide acta constitutiva, declaración anual e identificación en un solo PDF por formulario. Conviene guardarlos en almacenamiento privado y cifrado.</p></li>
+        <li><span class="num">07</span><h3>Eventos y noticias</h3><p>No hay calendario ni noticias. La prensa en línea todavía cita al Consejo anterior.</p></li>
+        <li><span class="num">08</span><h3>Buscadores</h3><p>La portada se titula "Inicio", tiene 5 títulos principales y no muestra Google Analytics ni Search Console.</p></li>
+        <li><span class="num">09</span><h3>Imágenes propias</h3><p>Algunas imágenes son de banco; las fotografías reales del Consejo comunican mejor.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="publicos-t">
+    <div class="contenedor">
+      <div class="seccion-cabeza"><p class="antetitulo">La propuesta</p><h2 id="publicos-t">Un sitio que trabaja para cuatro públicos</h2></div>
+      <ul class="bloques publicos">
+        <li><svg class="icono" aria-hidden="true"><use href="#i-buscar"/></svg><h3>Quien busca proveedoras</h3><p>Encuentra por servicio o giro, ve la página de cada empresa y contacta directo por WhatsApp.</p></li>
+        <li><svg class="icono" aria-hidden="true"><use href="#i-estrella"/></svg><h3>Empresarias que evalúan afiliarse</h3><p>Ven beneficios, costo, requisitos y tiempos, e inician su solicitud en línea con sus documentos protegidos.</p></li>
+        <li><svg class="icono" aria-hidden="true"><use href="#i-usuaria"/></svg><h3>Asociadas</h3><p>Actualizan su ficha desde el celular, consultan su membresía y ven cuántos contactos les genera el directorio.</p></li>
+        <li><svg class="icono" aria-hidden="true"><use href="#i-escudo"/></svg><h3>Consejo Directivo</h3><p>Administra padrón, solicitudes, cuotas y eventos desde un panel, con reportes para sus informes.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="alterno" id="planes" aria-labelledby="planes-t">
+    <div class="contenedor">
+      <div class="seccion-cabeza"><p class="antetitulo">Alcance</p><h2 id="planes-t">Tres planes</h2><p>Cada plan incluye todo lo del anterior. En las maquetas se puede cambiar de plan para ver la diferencia.</p></div>
+      <div class="tabla-envoltura" role="region" aria-labelledby="planes-t" tabindex="0">
+        <table>
+          <thead><tr><th scope="col">Función</th><th scope="col">Plan 1 · Presencia</th><th scope="col">Plan 2 · Comunidad</th><th scope="col">Plan 3 · Gestión</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Sitio nuevo con modos claro, oscuro y alto contraste</th><td class="si">Sí</td><td class="si">Sí</td><td class="si">Sí</td></tr>
+            <tr><th scope="row">Directorio con búsqueda por servicio y giro</th><td class="si">Sí</td><td class="si">Sí</td><td class="si">Sí</td></tr>
+            <tr><th scope="row">Página propia por asociada en Google</th><td class="si">Sí</td><td class="si">Sí</td><td class="si">Sí</td></tr>
+            <tr><th scope="row">Afiliación con solicitud y documentos protegidos</th><td class="si">Sí</td><td class="si">Sí</td><td class="si">Sí</td></tr>
+            <tr><th scope="row">Noticias, sala de prensa, consejo, videos</th><td class="si">Sí</td><td class="si">Sí</td><td class="si">Sí</td></tr>
+            <tr><th scope="row">SEO, Google Analytics, Search Console</th><td class="si">Sí</td><td class="si">Sí</td><td class="si">Sí</td></tr>
+            <tr><th scope="row">Español e inglés</th><td class="si">Sí</td><td class="si">Sí</td><td class="si">Sí</td></tr>
+            <tr><th scope="row">Área privada: cada socia edita su ficha</th><td class="no">—</td><td class="si">Sí</td><td class="si">Sí</td></tr>
+            <tr><th scope="row">Membresía, documentos y ofertas entre socias</th><td class="no">—</td><td class="si">Sí</td><td class="si">Sí</td></tr>
+            <tr><th scope="row">Reporte de visitas y contactos por socia</th><td class="no">—</td><td class="si">Sí</td><td class="si">Sí</td></tr>
+            <tr><th scope="row">Padrón y flujo de solicitudes de ingreso</th><td class="no">—</td><td class="si">Sí</td><td class="si">Sí</td></tr>
+            <tr><th scope="row">Calendario con registro a eventos</th><td class="no">—</td><td class="no">—</td><td class="si">Sí</td></tr>
+            <tr><th scope="row">Pago en línea de eventos y cuotas</th><td class="no">—</td><td class="no">—</td><td class="si">Sí</td></tr>
+            <tr><th scope="row">Recordatorios por WhatsApp verificado</th><td class="no">—</td><td class="no">—</td><td class="si">Sí</td></tr>
+            <tr><th scope="row">Asistencias, constancias y panel de cuotas</th><td class="no">—</td><td class="no">—</td><td class="si">Sí</td></tr>
+          </tbody>
+          <tfoot>
+            <tr><th scope="row">Implementación</th><td><span class="pendiente">Por definir</span></td><td><span class="pendiente">Por definir</span></td><td><span class="pendiente">Por definir</span></td></tr>
+            <tr><th scope="row">Mensualidad</th><td><span class="pendiente">Por definir</span></td><td><span class="pendiente">Por definir</span></td><td><span class="pendiente">Por definir</span></td></tr>
+          </tfoot>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="extra-t">
+    <div class="contenedor">
+      <div class="seccion-cabeza"><p class="antetitulo">Servicios complementarios</p><h2 id="extra-t">Presencia continua</h2><p>Se combinan con cualquier plan y se alimentan del mismo contenido del sitio.</p></div>
+      <ul class="bloques servicios-extra">
+        <li><h3>Manejo de redes sociales</h3><p>Publicaciones de eventos, noticias y empresas de asociadas en Facebook e Instagram, con calendario mensual.</p><span class="pendiente">Costo por definir</span></li>
+        <li><h3>Videos generados con IA</h3><p>Cápsulas para redes y para el sitio: presentación de asociadas, invitaciones a eventos y contenido de afiliación.</p><span class="pendiente">Costo por definir</span></li>
+        <li><h3>App para asociadas</h3><p>Fase opcional: el área de asociadas como app en el celular, con avisos de eventos y cuotas.</p><span class="pendiente">Se cotiza por separado</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="alterno" aria-labelledby="maq-t">
+    <div class="contenedor">
+      <div class="seccion-cabeza"><p class="antetitulo">Maquetas</p><h2 id="maq-t">Tres temas para elegir</h2><p>Los tres usan los colores del sitio actual, que se confirman con el manual de AMEXME. Los datos marcados con recuadro punteado son provisionales.</p></div>
+      <ul class="bloques">
+        <li><h3>Institucional</h3><p>Confianza de cámara empresarial, buscador al frente.</p><a class="enlace-flecha" href="temas/institucional/index.html">Ver tema <svg class="icono" aria-hidden="true"><use href="#i-flecha"/></svg></a></li>
+        <li><h3>Editorial</h3><p>Historias de empresarias, lema a pantalla completa.</p><a class="enlace-flecha" href="temas/editorial/index.html">Ver tema <svg class="icono" aria-hidden="true"><use href="#i-flecha"/></svg></a></li>
+        <li><h3>Comunidad</h3><p>Directorio primero, estilo app.</p><a class="enlace-flecha" href="temas/comunidad/index.html">Ver tema <svg class="icono" aria-hidden="true"><use href="#i-flecha"/></svg></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section aria-labelledby="fases-t">
+    <div class="contenedor">
+      <div class="seccion-cabeza"><p class="antetitulo">Plan de trabajo</p><h2 id="fases-t">Por fases, sin apagar el sitio actual</h2></div>
+      <ol class="fases">
+        <li><h3>Presencia</h3><p>Sitio nuevo, directorio con búsqueda, fichas indexables, afiliación segura, SEO y analítica.</p></li>
+        <li><h3>Comunidad</h3><p>Área de asociadas, edición de fichas desde el celular, padrón, solicitudes y reporte de contactos.</p></li>
+        <li><h3>Gestión</h3><p>Calendario, registro y pago, recordatorios por WhatsApp, asistencias y panel de cuotas.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="alterno" aria-labelledby="datos-t">
+    <div class="contenedor">
+      <div class="seccion-cabeza"><p class="antetitulo">Seguridad y accesibilidad</p><h2 id="datos-t">Datos protegidos y un sitio para todas</h2></div>
+      <ul class="bloques">
+        <li><h3>Documentos privados</h3><p>Los documentos de afiliación se guardan cifrados y solo los consulta el Consejo.</p></li>
+        <li><h3>Aviso de privacidad</h3><p>Conforme a la ley de protección de datos personales, con consentimiento en cada formulario.</p></li>
+        <li><h3>Respaldos</h3><p>Copias de seguridad del sitio y del padrón.</p></li>
+        <li><h3>Accesibilidad</h3><p>Navegación con teclado, lectores de pantalla, alto contraste y tamaño de texto ajustable.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="cierre" aria-labelledby="cierre-t">
+    <div class="contenedor">
+      <h2 id="cierre-t">Siguientes pasos</h2>
+      <ol>
+        <li>Revisar las maquetas y elegir tema y plan.</li>
+        <li>Confirmar datos del capítulo: cuotas, contacto oficial, padrón y calendario.</li>
+        <li>Definir inversión y calendario de entrega.</li>
+      </ol>
+      <p class="firma">José Luis Sauri · Isaac Sauri<span>Contacto: <span class="pendiente">Teléfono y correo por agregar</span></span></p>
+    </div>
+  </section>
+</main>
+<script src="temas/compartido/datos.js"></script>
+<script src="temas/compartido/socias.js"></script>
+<script src="temas/compartido/sitio.js"></script>
+</body>
+</html>

@@ -1,0 +1,68 @@
+/* ============================================================
+   TEMA 2 · EDITORIAL — revista de historias de empresarias
+   Magenta dominante, foto a pantalla completa, videos al frente.
+   CSS clásico con flexbox. Solo variables --color-*.
+   ============================================================ */
+h1, h2 { text-transform: uppercase; letter-spacing: -.01em; font-weight: 800; }
+
+/* Cabecera ------------------------------------------------------ */
+.cabecera { background: var(--color-banda-2); color: var(--color-banda-texto); }
+.cabecera__fila { display: flex; flex-direction: column; align-items: center; gap: .75rem; padding-top: 1.25rem; padding-bottom: 1rem; }
+.cabecera__logo img { width: 260px; }
+.nav ul { display: flex; flex-wrap: wrap; justify-content: center; gap: .25rem 1.75rem; list-style: none; }
+.nav a { color: var(--color-banda-texto); text-decoration: none; font-family: var(--fuente-titulo); font-weight: 700; font-size: .85rem; letter-spacing: .14em; text-transform: uppercase; }
+.nav a:hover, .nav a[aria-current="page"] { text-decoration: underline; text-underline-offset: 6px; }
+.cabecera > .contenedor > .boton { display: none; }
+
+/* Portada ------------------------------------------------------- */
+.portada { position: relative; min-height: min(80vh, 720px); display: flex; align-items: flex-end; padding: 0; overflow: hidden; background: var(--color-banda-2); }
+.portada__fondo { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; }
+.portada::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 20%, var(--color-velo) 70%); }
+.portada__texto { position: relative; z-index: 1; display: flex; flex-direction: column; gap: 1.1rem; padding-top: 6rem; padding-bottom: 3.5rem; color: var(--marca-papel); }
+.portada h1 { color: var(--marca-papel); font-size: clamp(2.4rem, 7vw, 5.4rem); line-height: 1; }
+.portada .antetitulo { color: var(--marca-papel); }
+.portada__bajada { font-size: 1.2rem; max-width: 52ch; }
+.portada__botones { display: flex; flex-wrap: wrap; gap: .75rem; }
+.portada .boton--banda { color: var(--marca-papel); border-color: var(--marca-papel); }
+:root[data-modo="contraste"] .portada { min-height: 0; }
+:root[data-modo="contraste"] .portada__fondo { display: none; }
+
+/* Videos -------------------------------------------------------- */
+.videos { background: var(--color-fondo-alterno); }
+.video { border: 0; border-radius: 0; background: transparent; }
+.video img { border-radius: .4rem; }
+.video span { padding: .7rem 0; font-family: var(--fuente-titulo); }
+.video .icono { color: var(--color-acento-2); }
+
+/* Banda de directorio ------------------------------------------- */
+.directorio-banda { background: var(--color-banda-1); color: var(--color-banda-texto); }
+.directorio-banda h2, .directorio-banda .antetitulo { color: var(--color-banda-texto); }
+.directorio-banda__fila { display: flex; flex-wrap: wrap; gap: 2rem; align-items: center; }
+.directorio-banda__fila > div { flex: 1 1 380px; display: flex; flex-direction: column; gap: .6rem; }
+.directorio-banda .buscador { flex: 1 1 420px; }
+
+/* Tarjetas tipo revista ----------------------------------------- */
+.destacadas .resultados > li { flex: 1 1 calc(50% - 1rem); }
+.tarjeta-socia { border: 0; border-top: 3px solid var(--color-acento-2); border-radius: 0; background: transparent; padding: 1.25rem 0; }
+.tarjeta-socia__logo { width: 84px; height: 84px; flex-basis: 84px; border-radius: 50%; }
+.tarjeta-socia__empresa { font-size: 1.3rem; text-transform: uppercase; }
+.tarjeta-socia__giro { color: var(--color-acento-2); }
+
+/* Historia ------------------------------------------------------ */
+.linea { list-style: none; display: flex; flex-wrap: wrap; gap: 1.5rem; }
+.linea li { flex: 1 1 220px; display: flex; flex-direction: column; gap: .5rem; padding-top: 1rem; border-top: 3px solid var(--color-acento-2); }
+.linea b { font-family: var(--fuente-titulo); font-size: 2.2rem; color: var(--color-acento-2); }
+.linea b .pendiente { font-size: 1rem; }
+
+/* Afiliación ---------------------------------------------------- */
+.afiliate { background: var(--color-fondo-alterno); }
+.afiliate__beneficios .icono { color: var(--color-acento-2); width: 2rem; height: 2rem; }
+.afiliate__caja { border: 3px solid var(--color-acento-2); border-radius: 0; }
+
+.teaser-socias { background: var(--color-banda-2); color: var(--color-banda-texto); --color-acento-2: var(--color-banda-texto); }
+.teaser-socias h2, .teaser-socias .antetitulo { color: var(--color-banda-texto); }
+
+.consejera img { border-radius: 0; filter: grayscale(.15); }
+.proximos .evento__fecha { background: var(--color-banda-2); }
+.noticias__lista article { border-radius: 0; border-width: 0 0 0 4px; border-color: var(--color-acento-2); }
+.pie { background: var(--color-banda-1); }

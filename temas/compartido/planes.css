@@ -1,0 +1,36 @@
+/* ============================================================
+   PÁGINAS DE PLAN · área de asociadas y calendario
+   Usan la piel del tema elegido (se carga después de este archivo).
+   ============================================================ */
+.area__aviso { padding: 1.25rem; border-radius: .9rem; border: 2px dashed var(--color-acento-2); margin-bottom: 1.5rem; font-weight: 600; }
+.area__fila { display: flex; gap: 2rem; align-items: flex-start; flex-wrap: wrap; }
+.area__menu { flex: 0 0 260px; display: flex; flex-direction: column; gap: 1rem; padding: 1.25rem; border-radius: 1rem; background: var(--color-superficie); border: var(--borde-ancho) solid var(--color-borde-suave); }
+.area__usuaria { display: flex; gap: .7rem; align-items: center; }
+.area__usuaria b { display: block; font-family: var(--fuente-titulo); }
+.area__usuaria small { color: var(--color-texto-suave); font-size: .82rem; }
+.area__menu ul { list-style: none; display: flex; flex-direction: column; gap: .25rem; }
+.area__menu a { display: flex; gap: .6rem; align-items: center; padding: .6rem .7rem; border-radius: .6rem; text-decoration: none; color: var(--color-texto); font-weight: 600; }
+.area__menu a[aria-current="page"], .area__menu a:hover { background: var(--color-superficie-alta); }
+.area__contenido { flex: 1 1 320px; min-width: 0; display: flex; flex-direction: column; gap: 2rem; }
+.area__contenido h1 { font-size: 2rem; }
+.area__contenido section { padding: 0; display: flex; flex-direction: column; gap: .75rem; }
+.area__contenido h2, .consejo-panel h2 { font-size: 1.3rem; display: flex; gap: .5rem; align-items: center; flex-wrap: wrap; }
+.tarjetas-resumen { display: flex; flex-wrap: wrap; gap: 1rem; list-style: none; }
+.tarjetas-resumen li { flex: 1 1 200px; display: flex; flex-direction: column; gap: .35rem; align-items: flex-start; padding: 1.2rem; border-radius: .9rem; background: var(--color-superficie); border: var(--borde-ancho) solid var(--color-borde-suave); }
+.tarjetas-resumen span:first-child { font-size: .8rem; text-transform: uppercase; letter-spacing: .08em; font-weight: 700; color: var(--color-texto-suave); }
+.tarjetas-resumen b { font-family: var(--fuente-titulo); font-size: 1.25rem; }
+.tarjetas-resumen small { color: var(--color-texto-suave); }
+.estado-ok { color: var(--color-exito); }
+.formulario { display: flex; flex-direction: column; gap: .9rem; padding: 1.5rem; border-radius: 1rem; background: var(--color-superficie); border: var(--borde-ancho) solid var(--color-borde-suave); }
+.formulario label { display: flex; flex-direction: column; gap: .35rem; font-weight: 600; font-size: .92rem; }
+.formulario__fila label { flex: 1 1 220px; }
+.formulario input, .formulario select, .formulario textarea { min-height: 2.9rem; padding: .6rem .8rem; border-radius: .6rem; border: var(--borde-ancho) solid var(--color-borde); background: var(--color-fondo); color: var(--color-texto); }
+.formulario__fila { display: flex; flex-wrap: wrap; gap: .9rem; }
+.formulario .boton { align-self: flex-start; }
+.consejo-panel { margin-top: 2.5rem; display: flex; flex-direction: column; gap: 1rem; padding: 1.5rem; border-radius: 1rem; border: 2px dashed var(--color-acento-2); }
+.eventos-fila { display: flex; gap: 2rem; flex-wrap: wrap; align-items: flex-start; }
+.eventos-fila .eventos-lista { flex: 1 1 300px; min-width: 0; }
+.registro { flex: 0 1 320px; display: flex; flex-direction: column; gap: .8rem; padding: 1.4rem; border-radius: 1rem; background: var(--color-superficie); border: var(--borde-ancho) solid var(--color-borde-suave); }
+.pasos-registro { display: flex; flex-direction: column; gap: .5rem; padding-left: 1.2rem; }
+.registro .nota { font-size: .9rem; color: var(--color-texto-suave); }
+@media (max-width: 760px) { .area__menu { flex-basis: 100%; } }
